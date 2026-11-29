@@ -1,5 +1,7 @@
 ## Hi there 👋
 <img src="./meowmeow.png" width="300" alt="Pretty Kitty!">
+最近在搞前端喵，纯菜，当前技术栈为React,GSAP还有小白三件套。<br>
+原作应该是nisp_art的线稿喵。（应该没有记错吧，我也找不到了）<br>
 <!--
 **deadshotAlice/deadshotAlice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
