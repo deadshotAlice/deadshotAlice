@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+<img src="./meowmeow.png" width="300" alt="Pretty Kitty!">
 <!--
 **deadshotAlice/deadshotAlice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
